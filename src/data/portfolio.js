@@ -5,7 +5,7 @@ export const profile = {
   location: 'Bengaluru, Karnataka, India',
   github: 'https://github.com/srk-the-dev',
   linkedin: 'https://www.linkedin.com/in/dasu-sivarama-krishna-7913b0290',
-  portfolio: 'https://srk-the-dev.github.io/srk-portfolio',
+  portfolio: 'https://srk-the-dev.github.io/srk-portfolio-v2/',
   resume: './Siva_ATS_Optimized_Resume.pdf',
 };
 
@@ -73,7 +73,7 @@ export const projects = [
     description: 'Personal React portfolio with responsive sections, smooth navigation, a validated contact form and GitHub Pages deployment.',
     highlights: ['React.js components', 'Responsive layouts and animations', 'Contact form validation', 'GitHub Pages deployment'],
     tags: ['React.js', 'CSS3', 'GitHub Pages'],
-    liveUrl: profile.portfolio, repoUrl: 'https://github.com/srk-the-dev/srk-portfolio',
+    liveUrl: profile.portfolio, repoUrl: '',
   },
   {
     id: 'iot', title: 'Blockchain-Based IoT Authentication', subtitle: 'Academic project',
